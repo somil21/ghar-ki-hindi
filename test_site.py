@@ -26,6 +26,7 @@ def check(day):
             assert q.exists(), (day, str(f), u)
     it = ET.parse(P/"feed.xml").getroot().findall("channel/item"); assert len(it) == want
     ET.parse(P/"sitemap.xml")
+    assert (P/f"{C['indexnow_key']}.txt").read_text() == C["indexnow_key"]
     return {i.findtext("guid") for i in it}
 full = "--full" in sys.argv; seen = check(-3)
 for d in (range(0, last + 11) if full else (0, (dt.date.today() - launch).days, last + 5)):

@@ -74,6 +74,7 @@ def build():
     (OUT / "feed.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?><rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Ghar Ki Hindi: free Hindi worksheets</title><link>{BASE}/</link><description>New free Hindi worksheets for children who speak English</description><language>en</language><atom:link href="{BASE}/feed.xml" rel="self" type="application/rss+xml"/>{items}</channel></rss>', "utf-8")
     urls = [("", max(s["date"] for s in LIVE)), ("name/", LAUNCH), ("workbook/", LAUNCH)] + [(f"sheets/{s['slug']}/", s["date"]) for s in LIVE]
     (OUT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + "".join(f"<url><loc>{BASE}/{u}</loc><lastmod>{d}</lastmod></url>" for u, d in urls) + "</urlset>", "utf-8")
+    if C.get("indexnow_key"): (OUT / f"{C['indexnow_key']}.txt").write_text(C["indexnow_key"], "utf-8")
     (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n", "utf-8")
     print(f"{today}: {len(LIVE)} of {len(ALL)} sheets live" + ("" if BUY else ", workbook button off (no buy_url)"))
 if __name__ == "__main__": build()

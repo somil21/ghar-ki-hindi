@@ -11,3 +11,5 @@ To add sheets, add folders to `library/` and entries to `catalog.json` with the 
 
 Pictures: Noto Emoji by Google (Apache 2.0). Fonts: Baloo 2, Mukta, Noto Sans Devanagari (SIL OFL).
 Worksheets © Somil Saxena. Free for home and classroom use; not for resale.
+
+`ping.py` tells Bing and the other IndexNow search engines about new pages after each daily publish. To announce every page again, run the workflow by hand.
