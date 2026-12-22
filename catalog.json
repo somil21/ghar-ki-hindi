@@ -1,0 +1,3172 @@
+[
+ {
+  "slug": "hindi-calendar-2027",
+  "title": "Hindi calendar 2027 for children",
+  "cat": "Charts",
+  "color": "#C2185B",
+  "desc": "A 12-page calendar with month and day names in Hindi, Hindi digits next to the usual ones, and three picture words to learn each month.",
+  "pages": 12,
+  "words": [],
+  "tips": [
+   "Let your child write one word they learned in the square for that day.",
+   "It starts on Sunday, the way most Indian and American calendars do."
+  ],
+  "short": "Hindi calendar 2027",
+  "day": 0
+ },
+ {
+  "slug": "hindi-vowels-chart",
+  "title": "Hindi vowels chart (swar)",
+  "cat": "Charts",
+  "color": "#C2185B",
+  "desc": "All 13 Hindi vowels on one page. Each has its sound in English letters and a picture word to remember it by.",
+  "pages": 1,
+  "words": [
+   [
+    "अनानास",
+    "anaanaas",
+    "pineapple"
+   ],
+   [
+    "आम",
+    "aam",
+    "mango"
+   ],
+   [
+    "इमारत",
+    "imaarat",
+    "building"
+   ],
+   [
+    "ईंट",
+    "eent",
+    "brick"
+   ],
+   [
+    "उल्लू",
+    "ulloo",
+    "owl"
+   ],
+   [
+    "ऊँट",
+    "oont",
+    "camel"
+   ],
+   [
+    "ऋतु",
+    "ritu",
+    "season"
+   ],
+   [
+    "एक",
+    "ek",
+    "one"
+   ],
+   [
+    "ऐनक",
+    "ainak",
+    "glasses"
+   ],
+   [
+    "ओस",
+    "os",
+    "dew"
+   ],
+   [
+    "औरत",
+    "aurat",
+    "woman"
+   ],
+   [
+    "अंगूर",
+    "angoor",
+    "grapes"
+   ],
+   [
+    "प्रातः",
+    "praatah",
+    "early morning"
+   ]
+  ],
+  "tips": [
+   "Stick it where your child brushes their teeth and read one row a day.",
+   "The letters come in pairs: a short sound, then a long one. अ आ, इ ई, उ ऊ."
+  ],
+  "short": "Hindi vowels chart",
+  "day": 0
+ },
+ {
+  "slug": "hindi-consonants-chart",
+  "title": "Hindi consonants chart (vyanjan)",
+  "cat": "Charts",
+  "color": "#0B6E75",
+  "desc": "The full set of Hindi consonants with picture words and sounds in English letters, including क्ष, त्र, ज्ञ and श्र.",
+  "pages": 1,
+  "words": [
+   [
+    "कमल",
+    "kamal",
+    "lotus"
+   ],
+   [
+    "खरगोश",
+    "khargosh",
+    "rabbit"
+   ],
+   [
+    "गमला",
+    "gamlaa",
+    "flower pot"
+   ],
+   [
+    "घर",
+    "ghar",
+    "home, house"
+   ],
+   [
+    "रंग",
+    "rang",
+    "colour"
+   ],
+   [
+    "चम्मच",
+    "chammach",
+    "spoon"
+   ],
+   [
+    "छाता",
+    "chhaataa",
+    "umbrella"
+   ],
+   [
+    "जहाज़",
+    "jahaaz",
+    "ship"
+   ],
+   [
+    "झंडा",
+    "jhandaa",
+    "flag"
+   ],
+   [
+    "पंजा",
+    "panjaa",
+    "paw"
+   ],
+   [
+    "टमाटर",
+    "tamaatar",
+    "tomato"
+   ],
+   [
+    "ठंड",
+    "thand",
+    "cold"
+   ],
+   [
+    "डिब्बा",
+    "dibbaa",
+    "box"
+   ],
+   [
+    "ढोल",
+    "dhol",
+    "drum"
+   ],
+   [
+    "प्रणाम",
+    "pranaam",
+    "respectful hello"
+   ],
+   [
+    "तितली",
+    "titlee",
+    "butterfly"
+   ],
+   [
+    "थाली",
+    "thaalee",
+    "plate"
+   ],
+   [
+    "दरवाज़ा",
+    "darvaazaa",
+    "door"
+   ],
+   [
+    "धनुष",
+    "dhanush",
+    "bow"
+   ],
+   [
+    "नल",
+    "nal",
+    "tap"
+   ],
+   [
+    "पतंग",
+    "patang",
+    "kite"
+   ],
+   [
+    "फूल",
+    "phool",
+    "flower"
+   ],
+   [
+    "बकरी",
+    "bakree",
+    "goat"
+   ],
+   [
+    "भालू",
+    "bhaaloo",
+    "bear"
+   ],
+   [
+    "मछली",
+    "machhlee",
+    "fish"
+   ],
+   [
+    "यान",
+    "yaan",
+    "spacecraft"
+   ],
+   [
+    "रेल",
+    "rel",
+    "train"
+   ],
+   [
+    "लोमड़ी",
+    "lomdee",
+    "fox"
+   ],
+   [
+    "वन",
+    "van",
+    "forest"
+   ],
+   [
+    "शेर",
+    "sher",
+    "lion"
+   ],
+   [
+    "षट्कोण",
+    "shatkon",
+    "hexagon"
+   ],
+   [
+    "सेब",
+    "seb",
+    "apple"
+   ],
+   [
+    "हाथी",
+    "haathee",
+    "elephant"
+   ],
+   [
+    "सड़क",
+    "sadak",
+    "road"
+   ],
+   [
+    "सीढ़ी",
+    "seedhee",
+    "ladder"
+   ],
+   [
+    "पक्षी",
+    "pakshee",
+    "bird"
+   ],
+   [
+    "त्रिभुज",
+    "tribhuj",
+    "triangle"
+   ],
+   [
+    "विज्ञान",
+    "vigyaan",
+    "science"
+   ],
+   [
+    "श्रमिक",
+    "shramik",
+    "worker"
+   ]
+  ],
+  "tips": [
+   "Each row in the first part is made in the same place in the mouth, so read it row by row.",
+   "The second and fourth letters in a row come with a puff of air."
+  ],
+  "short": "Hindi consonants chart",
+  "day": 0
+ },
+ {
+  "slug": "barakhadi-chart",
+  "title": "Barakhadi chart",
+  "cat": "Charts",
+  "color": "#6A3FA0",
+  "desc": "Every Hindi consonant with every vowel sign, on two clean pages. This is the chart teachers use to practise reading.",
+  "pages": 2,
+  "words": [],
+  "tips": [
+   "Cover the row with a strip of paper and slide it along, one square at a time.",
+   "रु and रू look different from the rest: the sign sits on the side of र."
+  ],
+  "short": "Barakhadi chart",
+  "day": 0
+ },
+ {
+  "slug": "hindi-numbers-1-to-100",
+  "title": "Hindi numbers 1 to 100",
+  "cat": "Numbers",
+  "color": "#C75B00",
+  "desc": "Hindi number names from 1 to 100 with the sound of each in English letters. Two pages, 50 numbers on each.",
+  "pages": 2,
+  "words": [
+   [
+    "एक",
+    "ek",
+    "1"
+   ],
+   [
+    "दो",
+    "do",
+    "2"
+   ],
+   [
+    "तीन",
+    "teen",
+    "3"
+   ],
+   [
+    "चार",
+    "chaar",
+    "4"
+   ],
+   [
+    "पाँच",
+    "paanch",
+    "5"
+   ],
+   [
+    "छह",
+    "chhah",
+    "6"
+   ],
+   [
+    "सात",
+    "saat",
+    "7"
+   ],
+   [
+    "आठ",
+    "aath",
+    "8"
+   ],
+   [
+    "नौ",
+    "nau",
+    "9"
+   ],
+   [
+    "दस",
+    "das",
+    "10"
+   ],
+   [
+    "ग्यारह",
+    "gyaarah",
+    "11"
+   ],
+   [
+    "बारह",
+    "baarah",
+    "12"
+   ],
+   [
+    "तेरह",
+    "terah",
+    "13"
+   ],
+   [
+    "चौदह",
+    "chaudah",
+    "14"
+   ],
+   [
+    "पंद्रह",
+    "pandrah",
+    "15"
+   ],
+   [
+    "सोलह",
+    "solah",
+    "16"
+   ],
+   [
+    "सत्रह",
+    "satrah",
+    "17"
+   ],
+   [
+    "अठारह",
+    "athaarah",
+    "18"
+   ],
+   [
+    "उन्नीस",
+    "unnees",
+    "19"
+   ],
+   [
+    "बीस",
+    "bees",
+    "20"
+   ],
+   [
+    "इक्कीस",
+    "ikkees",
+    "21"
+   ],
+   [
+    "बाईस",
+    "baaees",
+    "22"
+   ],
+   [
+    "तेईस",
+    "teees",
+    "23"
+   ],
+   [
+    "चौबीस",
+    "chaubees",
+    "24"
+   ],
+   [
+    "पच्चीस",
+    "pachchees",
+    "25"
+   ],
+   [
+    "छब्बीस",
+    "chhabbees",
+    "26"
+   ],
+   [
+    "सत्ताईस",
+    "sattaaees",
+    "27"
+   ],
+   [
+    "अट्ठाईस",
+    "atthaaees",
+    "28"
+   ],
+   [
+    "उनतीस",
+    "untees",
+    "29"
+   ],
+   [
+    "तीस",
+    "tees",
+    "30"
+   ],
+   [
+    "इकतीस",
+    "iktees",
+    "31"
+   ],
+   [
+    "बत्तीस",
+    "battees",
+    "32"
+   ],
+   [
+    "तैंतीस",
+    "taintees",
+    "33"
+   ],
+   [
+    "चौंतीस",
+    "chauntees",
+    "34"
+   ],
+   [
+    "पैंतीस",
+    "paintees",
+    "35"
+   ],
+   [
+    "छत्तीस",
+    "chhattees",
+    "36"
+   ],
+   [
+    "सैंतीस",
+    "saintees",
+    "37"
+   ],
+   [
+    "अड़तीस",
+    "adtees",
+    "38"
+   ],
+   [
+    "उनतालीस",
+    "untaalees",
+    "39"
+   ],
+   [
+    "चालीस",
+    "chaalees",
+    "40"
+   ],
+   [
+    "इकतालीस",
+    "iktaalees",
+    "41"
+   ],
+   [
+    "बयालीस",
+    "bayaalees",
+    "42"
+   ],
+   [
+    "तैंतालीस",
+    "taintaalees",
+    "43"
+   ],
+   [
+    "चौवालीस",
+    "chauvaalees",
+    "44"
+   ],
+   [
+    "पैंतालीस",
+    "paintaalees",
+    "45"
+   ],
+   [
+    "छियालीस",
+    "chhiyaalees",
+    "46"
+   ],
+   [
+    "सैंतालीस",
+    "saintaalees",
+    "47"
+   ],
+   [
+    "अड़तालीस",
+    "adtaalees",
+    "48"
+   ],
+   [
+    "उनचास",
+    "unchaas",
+    "49"
+   ],
+   [
+    "पचास",
+    "pachaas",
+    "50"
+   ],
+   [
+    "इक्यावन",
+    "ikyaavan",
+    "51"
+   ],
+   [
+    "बावन",
+    "baavan",
+    "52"
+   ],
+   [
+    "तिरपन",
+    "tirpan",
+    "53"
+   ],
+   [
+    "चौवन",
+    "chauvan",
+    "54"
+   ],
+   [
+    "पचपन",
+    "pachpan",
+    "55"
+   ],
+   [
+    "छप्पन",
+    "chhappan",
+    "56"
+   ],
+   [
+    "सत्तावन",
+    "sattaavan",
+    "57"
+   ],
+   [
+    "अट्ठावन",
+    "atthaavan",
+    "58"
+   ],
+   [
+    "उनसठ",
+    "unsath",
+    "59"
+   ],
+   [
+    "साठ",
+    "saath",
+    "60"
+   ],
+   [
+    "इकसठ",
+    "iksath",
+    "61"
+   ],
+   [
+    "बासठ",
+    "baasath",
+    "62"
+   ],
+   [
+    "तिरसठ",
+    "tirsath",
+    "63"
+   ],
+   [
+    "चौंसठ",
+    "chaunsath",
+    "64"
+   ],
+   [
+    "पैंसठ",
+    "painsath",
+    "65"
+   ],
+   [
+    "छियासठ",
+    "chhiyaasath",
+    "66"
+   ],
+   [
+    "सड़सठ",
+    "sadsath",
+    "67"
+   ],
+   [
+    "अड़सठ",
+    "adsath",
+    "68"
+   ],
+   [
+    "उनहत्तर",
+    "unhattar",
+    "69"
+   ],
+   [
+    "सत्तर",
+    "sattar",
+    "70"
+   ],
+   [
+    "इकहत्तर",
+    "ikhattar",
+    "71"
+   ],
+   [
+    "बहत्तर",
+    "bahattar",
+    "72"
+   ],
+   [
+    "तिहत्तर",
+    "tihattar",
+    "73"
+   ],
+   [
+    "चौहत्तर",
+    "chauhattar",
+    "74"
+   ],
+   [
+    "पचहत्तर",
+    "pachhattar",
+    "75"
+   ],
+   [
+    "छिहत्तर",
+    "chhihattar",
+    "76"
+   ],
+   [
+    "सतहत्तर",
+    "sathattar",
+    "77"
+   ],
+   [
+    "अठहत्तर",
+    "athhattar",
+    "78"
+   ],
+   [
+    "उनासी",
+    "unaasee",
+    "79"
+   ],
+   [
+    "अस्सी",
+    "assee",
+    "80"
+   ],
+   [
+    "इक्यासी",
+    "ikyaasee",
+    "81"
+   ],
+   [
+    "बयासी",
+    "bayaasee",
+    "82"
+   ],
+   [
+    "तिरासी",
+    "tiraasee",
+    "83"
+   ],
+   [
+    "चौरासी",
+    "chauraasee",
+    "84"
+   ],
+   [
+    "पचासी",
+    "pachaasee",
+    "85"
+   ],
+   [
+    "छियासी",
+    "chhiyaasee",
+    "86"
+   ],
+   [
+    "सत्तासी",
+    "sattaasee",
+    "87"
+   ],
+   [
+    "अट्ठासी",
+    "atthaasee",
+    "88"
+   ],
+   [
+    "नवासी",
+    "navaasee",
+    "89"
+   ],
+   [
+    "नब्बे",
+    "nabbe",
+    "90"
+   ],
+   [
+    "इक्यानवे",
+    "ikyaanve",
+    "91"
+   ],
+   [
+    "बानवे",
+    "baanve",
+    "92"
+   ],
+   [
+    "तिरानवे",
+    "tiraanve",
+    "93"
+   ],
+   [
+    "चौरानवे",
+    "chauraanve",
+    "94"
+   ],
+   [
+    "पचानवे",
+    "pachaanve",
+    "95"
+   ],
+   [
+    "छियानवे",
+    "chhiyaanve",
+    "96"
+   ],
+   [
+    "सत्तानवे",
+    "sattaanve",
+    "97"
+   ],
+   [
+    "अट्ठानवे",
+    "atthaanve",
+    "98"
+   ],
+   [
+    "निन्यानवे",
+    "ninyaanve",
+    "99"
+   ],
+   [
+    "सौ",
+    "sau",
+    "100"
+   ]
+  ],
+  "tips": [
+   "Hindi numbers do not follow a neat pattern like English ones, so everyone learns them by heart. Two a day is plenty.",
+   "The number just before each ten often starts with “un”: untees (29) is one before tees (30)."
+  ],
+  "short": "Hindi numbers 1 to 100",
+  "day": 0
+ },
+ {
+  "slug": "hindi-phrases-for-calling-grandparents",
+  "title": "Hindi phrases for calling grandparents",
+  "cat": "Speaking",
+  "color": "#0B6E75",
+  "desc": "Ten easy Hindi phrases for a video call with Dadi, Dada, Nani or Nana, with how to say each one.",
+  "pages": 1,
+  "words": [
+   [
+    "नमस्ते दादी!",
+    "namaste daadee!",
+    "Hello, Grandma!"
+   ],
+   [
+    "आप कैसी हैं?",
+    "aap kaisee hain?",
+    "How are you?"
+   ],
+   [
+    "आप कैसे हैं?",
+    "aap kaise hain?",
+    "How are you?"
+   ],
+   [
+    "मैं ठीक हूँ।",
+    "main theek hoon.",
+    "I am fine."
+   ],
+   [
+    "आपने खाना खाया?",
+    "aapne khaanaa khaayaa?",
+    "Have you eaten?"
+   ],
+   [
+    "मुझे आपकी याद आती है।",
+    "mujhe aapkee yaad aatee hai.",
+    "I miss you."
+   ],
+   [
+    "मैं आपसे प्यार करता हूँ।",
+    "main aapse pyaar kartaa hoon.",
+    "I love you."
+   ],
+   [
+    "मैं आपसे प्यार करती हूँ।",
+    "main aapse pyaar kartee hoon.",
+    "I love you."
+   ],
+   [
+    "फिर मिलेंगे!",
+    "phir milenge!",
+    "See you again!"
+   ],
+   [
+    "शुभ रात्रि।",
+    "shubh raatri.",
+    "Good night."
+   ]
+  ],
+  "tips": [
+   "Practise just before you dial.",
+   "Boys and girls end some words differently. The note shows which is which."
+  ],
+  "short": "Hindi phrases for calling grandparents",
+  "day": 0
+ },
+ {
+  "slug": "hindi-letter-bingo",
+  "title": "Hindi letter bingo",
+  "cat": "Games",
+  "color": "#C75B00",
+  "desc": "Six bingo cards with Hindi consonants, plus letters to cut out for the caller. For two to six players.",
+  "pages": 7,
+  "words": [],
+  "tips": [
+   "The caller’s letters have English sounds on them, so a grown-up who cannot read Hindi can run the game."
+  ],
+  "short": "Hindi letter bingo",
+  "day": 0
+ },
+ {
+  "slug": "happy-new-year-in-hindi-card",
+  "title": "Happy new year card in Hindi",
+  "cat": "Cards to colour",
+  "color": "#C2185B",
+  "desc": "Big outline letters that say “nayaa saal mubaarak” (happy new year) for your child to colour in and give away.",
+  "pages": 1,
+  "words": [
+   [
+    "नया साल मुबारक",
+    "nayaa saal mubaarak",
+    "Happy new year"
+   ]
+  ],
+  "tips": [
+   "Print on thick paper and fold, or stick it on the fridge.",
+   "Trace the letters with a finger first, then colour."
+  ],
+  "short": "Happy new year card in Hindi",
+  "day": 0
+ },
+ {
+  "slug": "days-of-the-week-in-hindi",
+  "title": "Days of the week in Hindi",
+  "cat": "Charts",
+  "color": "#1F5FBF",
+  "desc": "The seven days in Hindi, with how to say them, plus lines to write today’s day.",
+  "pages": 1,
+  "words": [
+   [
+    "सोमवार",
+    "somvaar",
+    "Monday"
+   ],
+   [
+    "मंगलवार",
+    "mangalvaar",
+    "Tuesday"
+   ],
+   [
+    "बुधवार",
+    "budhvaar",
+    "Wednesday"
+   ],
+   [
+    "गुरुवार",
+    "guruvaar",
+    "Thursday"
+   ],
+   [
+    "शुक्रवार",
+    "shukravaar",
+    "Friday"
+   ],
+   [
+    "शनिवार",
+    "shanivaar",
+    "Saturday"
+   ],
+   [
+    "रविवार",
+    "ravivaar",
+    "Sunday"
+   ]
+  ],
+  "tips": [
+   "Ask “aaj kaun saa din hai?” (what day is it today?) at breakfast."
+  ],
+  "short": "Days of the week in Hindi",
+  "day": 0
+ },
+ {
+  "slug": "months-in-hindi",
+  "title": "Months of the year in Hindi",
+  "cat": "Charts",
+  "color": "#1F5FBF",
+  "desc": "The twelve months as Hindi speakers say them, with English letters beside each one.",
+  "pages": 1,
+  "words": [
+   [
+    "जनवरी",
+    "janvaree",
+    "January"
+   ],
+   [
+    "फ़रवरी",
+    "farvaree",
+    "February"
+   ],
+   [
+    "मार्च",
+    "maarch",
+    "March"
+   ],
+   [
+    "अप्रैल",
+    "aprail",
+    "April"
+   ],
+   [
+    "मई",
+    "maee",
+    "May"
+   ],
+   [
+    "जून",
+    "joon",
+    "June"
+   ],
+   [
+    "जुलाई",
+    "julaaee",
+    "July"
+   ],
+   [
+    "अगस्त",
+    "agast",
+    "August"
+   ],
+   [
+    "सितंबर",
+    "sitambar",
+    "September"
+   ],
+   [
+    "अक्टूबर",
+    "aktoobar",
+    "October"
+   ],
+   [
+    "नवंबर",
+    "navambar",
+    "November"
+   ],
+   [
+    "दिसंबर",
+    "disambar",
+    "December"
+   ]
+  ],
+  "tips": [
+   "Find your birthday month and write it on a card."
+  ],
+  "short": "Months of the year in Hindi",
+  "day": 0
+ },
+ {
+  "slug": "trace-hindi-numbers-1-to-10",
+  "title": "Trace Hindi numbers 1 to 10",
+  "cat": "Numbers",
+  "color": "#C75B00",
+  "desc": "Dotted Hindi digits from १ to १० to trace and copy, with the name of each number.",
+  "pages": 1,
+  "words": [
+   [
+    "एक",
+    "ek",
+    "one"
+   ],
+   [
+    "दो",
+    "do",
+    "two"
+   ],
+   [
+    "तीन",
+    "teen",
+    "three"
+   ],
+   [
+    "चार",
+    "chaar",
+    "four"
+   ],
+   [
+    "पाँच",
+    "paanch",
+    "five"
+   ],
+   [
+    "छह",
+    "chhah",
+    "six"
+   ],
+   [
+    "सात",
+    "saat",
+    "seven"
+   ],
+   [
+    "आठ",
+    "aath",
+    "eight"
+   ],
+   [
+    "नौ",
+    "nau",
+    "nine"
+   ],
+   [
+    "दस",
+    "das",
+    "ten"
+   ]
+  ],
+  "tips": [
+   "Children see these digits on temple walls, old clocks and Indian coins. Go hunting for them."
+  ],
+  "short": "Trace Hindi numbers 1 to 10",
+  "day": 0
+ },
+ {
+  "slug": "family-words-in-hindi",
+  "title": "Family members in Hindi",
+  "cat": "Picture words",
+  "color": "#C75B00",
+  "desc": "12 family words with pictures, Hindi script, English letters and meanings, all on one page.",
+  "pages": 1,
+  "words": [
+   [
+    "माँ",
+    "maa",
+    "mum, mom"
+   ],
+   [
+    "पापा",
+    "paapaa",
+    "dad"
+   ],
+   [
+    "बहन",
+    "bahan",
+    "sister"
+   ],
+   [
+    "भाई",
+    "bhaaee",
+    "brother"
+   ],
+   [
+    "दादा",
+    "daadaa",
+    "grandfather (dad's side)"
+   ],
+   [
+    "दादी",
+    "daadee",
+    "grandmother (dad's side)"
+   ],
+   [
+    "नाना",
+    "naanaa",
+    "grandfather (mum's side)"
+   ],
+   [
+    "नानी",
+    "naanee",
+    "grandmother (mum's side)"
+   ],
+   [
+    "चाचा",
+    "chaachaa",
+    "uncle (dad's younger brother)"
+   ],
+   [
+    "बुआ",
+    "buaa",
+    "aunt (dad's sister)"
+   ],
+   [
+    "मामा",
+    "maamaa",
+    "uncle (mum's brother)"
+   ],
+   [
+    "मौसी",
+    "mausee",
+    "aunt (mum's sister)"
+   ]
+  ],
+  "tips": [
+   "Cover the English and see how many your child remembers.",
+   "Point at the real thing and say the Hindi word."
+  ],
+  "short": "Family members in Hindi",
+  "day": 0
+ },
+ {
+  "slug": "animals-words-in-hindi",
+  "title": "Animals in Hindi",
+  "cat": "Picture words",
+  "color": "#C75B00",
+  "desc": "12 animal names with pictures, Hindi script, English letters and meanings, all on one page.",
+  "pages": 1,
+  "words": [
+   [
+    "गाय",
+    "gaay",
+    "cow"
+   ],
+   [
+    "कुत्ता",
+    "kuttaa",
+    "dog"
+   ],
+   [
+    "बिल्ली",
+    "billee",
+    "cat"
+   ],
+   [
+    "हाथी",
+    "haathee",
+    "elephant"
+   ],
+   [
+    "शेर",
+    "sher",
+    "lion"
+   ],
+   [
+    "बंदर",
+    "bandar",
+    "monkey"
+   ],
+   [
+    "घोड़ा",
+    "ghodaa",
+    "horse"
+   ],
+   [
+    "खरगोश",
+    "khargosh",
+    "rabbit"
+   ],
+   [
+    "भालू",
+    "bhaaloo",
+    "bear"
+   ],
+   [
+    "भेड़",
+    "bhed",
+    "sheep"
+   ],
+   [
+    "बकरी",
+    "bakree",
+    "goat"
+   ],
+   [
+    "लोमड़ी",
+    "lomdee",
+    "fox"
+   ]
+  ],
+  "tips": [
+   "Cover the English and see how many your child remembers.",
+   "Point at the real thing and say the Hindi word."
+  ],
+  "short": "Animals in Hindi",
+  "day": 0
+ },
+ {
+  "slug": "colours-words-in-hindi",
+  "title": "Colours in Hindi",
+  "cat": "Picture words",
+  "color": "#C75B00",
+  "desc": "10 colour names with pictures, Hindi script, English letters and meanings, all on one page.",
+  "pages": 1,
+  "words": [
+   [
+    "लाल",
+    "laal",
+    "red"
+   ],
+   [
+    "नीला",
+    "neelaa",
+    "blue"
+   ],
+   [
+    "पीला",
+    "peelaa",
+    "yellow"
+   ],
+   [
+    "हरा",
+    "haraa",
+    "green"
+   ],
+   [
+    "काला",
+    "kaalaa",
+    "black"
+   ],
+   [
+    "सफ़ेद",
+    "safed",
+    "white"
+   ],
+   [
+    "नारंगी",
+    "naarangee",
+    "orange"
+   ],
+   [
+    "गुलाबी",
+    "gulaabee",
+    "pink"
+   ],
+   [
+    "बैंगनी",
+    "baingnee",
+    "purple"
+   ],
+   [
+    "भूरा",
+    "bhooraa",
+    "brown"
+   ]
+  ],
+  "tips": [
+   "Cover the English and see how many your child remembers.",
+   "Point at the real thing and say the Hindi word."
+  ],
+  "short": "Colours in Hindi",
+  "day": 0
+ },
+ {
+  "slug": "hindi-word-search-animals",
+  "title": "Hindi word search: animals",
+  "cat": "Word searches",
+  "color": "#5B7F1D",
+  "desc": "Find 10 Hindi words from the theme “animals” in the grid. Each word has a picture clue, and the answers are on page two.",
+  "pages": 2,
+  "words": [
+   [
+    "खरगोश",
+    "khargosh",
+    "rabbit"
+   ],
+   [
+    "बंदर",
+    "bandar",
+    "monkey"
+   ],
+   [
+    "गाय",
+    "gaay",
+    "cow"
+   ],
+   [
+    "कुत्ता",
+    "kuttaa",
+    "dog"
+   ],
+   [
+    "बिल्ली",
+    "billee",
+    "cat"
+   ],
+   [
+    "हाथी",
+    "haathee",
+    "elephant"
+   ],
+   [
+    "शेर",
+    "sher",
+    "lion"
+   ],
+   [
+    "घोड़ा",
+    "ghodaa",
+    "horse"
+   ],
+   [
+    "भालू",
+    "bhaaloo",
+    "bear"
+   ],
+   [
+    "भेड़",
+    "bhed",
+    "sheep"
+   ]
+  ],
+  "tips": [
+   "In the grid, a consonant and its sign share one square, just as a Hindi reader sees them.",
+   "Say each word when you circle it."
+  ],
+  "short": "Word search: animals",
+  "day": 0
+ },
+ {
+  "slug": "hindi-word-search-family",
+  "title": "Hindi word search: my family",
+  "cat": "Word searches",
+  "color": "#5B7F1D",
+  "desc": "Find 10 Hindi words from the theme “my family” in the grid. Each word has a picture clue, and the answers are on page two.",
+  "pages": 2,
+  "words": [
+   [
+    "बहन",
+    "bahan",
+    "sister"
+   ],
+   [
+    "पापा",
+    "paapaa",
+    "dad"
+   ],
+   [
+    "भाई",
+    "bhaaee",
+    "brother"
+   ],
+   [
+    "दादा",
+    "daadaa",
+    "grandfather (dad's side)"
+   ],
+   [
+    "दादी",
+    "daadee",
+    "grandmother (dad's side)"
+   ],
+   [
+    "नाना",
+    "naanaa",
+    "grandfather (mum's side)"
+   ],
+   [
+    "नानी",
+    "naanee",
+    "grandmother (mum's side)"
+   ],
+   [
+    "चाचा",
+    "chaachaa",
+    "uncle (dad's younger brother)"
+   ],
+   [
+    "बुआ",
+    "buaa",
+    "aunt (dad's sister)"
+   ],
+   [
+    "मामा",
+    "maamaa",
+    "uncle (mum's brother)"
+   ]
+  ],
+  "tips": [
+   "In the grid, a consonant and its sign share one square, just as a Hindi reader sees them.",
+   "Say each word when you circle it."
+  ],
+  "short": "Word search: my family",
+  "day": 0
+ },
+ {
+  "slug": "hindi-word-search-food",
+  "title": "Hindi word search: food and drink",
+  "cat": "Word searches",
+  "color": "#5B7F1D",
+  "desc": "Find 10 Hindi words from the theme “food and drink” in the grid. Each word has a picture clue, and the answers are on page two.",
+  "pages": 2,
+  "words": [
+   [
+    "चावल",
+    "chaaval",
+    "rice"
+   ],
+   [
+    "शहद",
+    "shahad",
+    "honey"
+   ],
+   [
+    "रोटी",
+    "rotee",
+    "flatbread"
+   ],
+   [
+    "दाल",
+    "daal",
+    "lentils"
+   ],
+   [
+    "सब्ज़ी",
+    "sabzee",
+    "vegetables"
+   ],
+   [
+    "दही",
+    "dahee",
+    "yoghurt"
+   ],
+   [
+    "दूध",
+    "doodh",
+    "milk"
+   ],
+   [
+    "पानी",
+    "paanee",
+    "water"
+   ],
+   [
+    "चाय",
+    "chaay",
+    "tea"
+   ],
+   [
+    "अंडा",
+    "andaa",
+    "egg"
+   ]
+  ],
+  "tips": [
+   "In the grid, a consonant and its sign share one square, just as a Hindi reader sees them.",
+   "Say each word when you circle it."
+  ],
+  "short": "Word search: food and drink",
+  "day": 0
+ },
+ {
+  "slug": "happy-birthday-in-hindi-card",
+  "title": "Happy birthday card in Hindi",
+  "cat": "Cards to colour",
+  "color": "#C2185B",
+  "desc": "Big outline letters that say “janmdin mubaarak” (happy birthday) for your child to colour in and give away.",
+  "pages": 1,
+  "words": [
+   [
+    "जन्मदिन मुबारक",
+    "janmdin mubaarak",
+    "Happy birthday"
+   ]
+  ],
+  "tips": [
+   "Print on thick paper and fold, or stick it on the fridge.",
+   "Trace the letters with a finger first, then colour."
+  ],
+  "short": "Happy birthday card in Hindi",
+  "day": 0
+ },
+ {
+  "slug": "thank-you-card-in-hindi",
+  "title": "Thank you card in Hindi",
+  "cat": "Cards to colour",
+  "color": "#C2185B",
+  "desc": "Big outline letters that say “dhanyavaad” (thank you) for your child to colour in and give away.",
+  "pages": 1,
+  "words": [
+   [
+    "धन्यवाद",
+    "dhanyavaad",
+    "Thank you"
+   ]
+  ],
+  "tips": [
+   "Print on thick paper and fold, or stick it on the fridge.",
+   "Trace the letters with a finger first, then colour."
+  ],
+  "short": "Thank you card in Hindi",
+  "day": 0
+ },
+ {
+  "slug": "hindi-letter-vowel-a",
+  "title": "Trace the Hindi letter अ (a)",
+  "cat": "Letters",
+  "color": "#C2185B",
+  "desc": "Trace and write अ, said “a”, like a in about. The picture word is अनानास (anaanaas), which means pineapple.",
+  "pages": 1,
+  "words": [
+   [
+    "अनानास",
+    "anaanaas",
+    "pineapple"
+   ]
+  ],
+  "tips": [
+   "Say “a” out loud each time your child finishes one अ.",
+   "Draw the shape first and the line on top last."
+  ],
+  "short": "Hindi letter अ",
+  "day": 0
+ },
+ {
+  "slug": "hindi-letter-vowel-aa",
+  "title": "Trace the Hindi letter आ (aa)",
+  "cat": "Letters",
+  "color": "#C2185B",
+  "desc": "Trace and write आ, said “aa”, like a in father. The picture word is आम (aam), which means mango.",
+  "pages": 1,
+  "words": [
+   [
+    "आम",
+    "aam",
+    "mango"
+   ]
+  ],
+  "tips": [
+   "Say “aa” out loud each time your child finishes one आ.",
+   "Draw the shape first and the line on top last."
+  ],
+  "short": "Hindi letter आ",
+  "day": 0
+ },
+ {
+  "slug": "hindi-letter-vowel-i",
+  "title": "Trace the Hindi letter इ (i)",
+  "cat": "Letters",
+  "color": "#C2185B",
+  "desc": "Trace and write इ, said “i”, like i in sit. The picture word is इमारत (imaarat), which means building.",
+  "pages": 1,
+  "words": [
+   [
+    "इमारत",
+    "imaarat",
+    "building"
+   ]
+  ],
+  "tips": [
+   "Say “i” out loud each time your child finishes one इ.",
+   "Draw the shape first and the line on top last."
+  ],
+  "short": "Hindi letter इ",
+  "day": 0
+ },
+ {
+  "slug": "hindi-letter-vowel-ee",
+  "title": "Trace the Hindi letter ई (ee)",
+  "cat": "Letters",
+  "color": "#C2185B",
+  "desc": "Trace and write ई, said “ee”, like ee in see. The picture word is ईंट (eent), which means brick.",
+  "pages": 1,
+  "words": [
+   [
+    "ईंट",
+    "eent",
+    "brick"
+   ]
+  ],
+  "tips": [
+   "Say “ee” out loud each time your child finishes one ई.",
+   "Draw the shape first and the line on top last."
+  ],
+  "short": "Hindi letter ई",
+  "day": 0
+ },
+ {
+  "slug": "hindi-letter-vowel-u",
+  "title": "Trace the Hindi letter उ (u)",
+  "cat": "Letters",
+  "color": "#C2185B",
+  "desc": "Trace and write उ, said “u”, like u in put. The picture word is उल्लू (ulloo), which means owl.",
+  "pages": 1,
+  "words": [
+   [
+    "उल्लू",
+    "ulloo",
+    "owl"
+   ]
+  ],
+  "tips": [
+   "Say “u” out loud each time your child finishes one उ.",
+   "Draw the shape first and the line on top last."
+  ],
+  "short": "Hindi letter उ",
+  "day": 0
+ },
+ {
+  "slug": "hindi-letter-vowel-oo",
+  "title": "Trace the Hindi letter ऊ (oo)",
+  "cat": "Letters",
+  "color": "#C2185B",
+  "desc": "Trace and write ऊ, said “oo”, like oo in moon. The picture word is ऊँट (oont), which means camel.",
+  "pages": 1,
+  "words": [
+   [
+    "ऊँट",
+    "oont",
+    "camel"
+   ]
+  ],
+  "tips": [
+   "Say “oo” out loud each time your child finishes one ऊ.",
+   "Draw the shape first and the line on top last."
+  ],
+  "short": "Hindi letter ऊ",
+  "day": 0
+ },
+ {
+  "slug": "hindi-letter-vowel-e",
+  "title": "Trace the Hindi letter ए (e)",
+  "cat": "Letters",
+  "color": "#C2185B",
+  "desc": "Trace and write ए, said “e”, like ay in day. The picture word is एक (ek), which means one.",
+  "pages": 1,
+  "words": [
+   [
+    "एक",
+    "ek",
+    "one"
+   ]
+  ],
+  "tips": [
+   "Say “e” out loud each time your child finishes one ए.",
+   "Draw the shape first and the line on top last."
+  ],
+  "short": "Hindi letter ए",
+  "day": 0
+ },
+ {
+  "slug": "hindi-letter-vowel-o",
+  "title": "Trace the Hindi letter ओ (o)",
+  "cat": "Letters",
+  "color": "#C2185B",
+  "desc": "Trace and write ओ, said “o”, like o in go. The picture word is ओस (os), which means dew.",
+  "pages": 1,
+  "words": [
+   [
+    "ओस",
+    "os",
+    "dew"
+   ]
+  ],
+  "tips": [
+   "Say “o” out loud each time your child finishes one ओ.",
+   "Draw the shape first and the line on top last."
+  ],
+  "short": "Hindi letter ओ",
+  "day": 0
+ },
+ {
+  "slug": "hindi-letter-consonant-ka",
+  "title": "Trace the Hindi letter क (ka)",
+  "cat": "Letters",
+  "color": "#0B6E75",
+  "desc": "Trace and write क, said “ka”, like k in sky. The picture word is कमल (kamal), which means lotus.",
+  "pages": 1,
+  "words": [
+   [
+    "कमल",
+    "kamal",
+    "lotus"
+   ]
+  ],
+  "tips": [
+   "Say “ka” out loud each time your child finishes one क.",
+   "Draw the shape first and the line on top last."
+  ],
+  "short": "Hindi letter क",
+  "day": 1
+ },
+ {
+  "slug": "hindi-word-search-colours",
+  "title": "Hindi word search: colours",
+  "cat": "Word searches",
+  "color": "#5B7F1D",
+  "desc": "Find 10 Hindi words from the theme “colours” in the grid. Each word has a picture clue, and the answers are on page two.",
+  "pages": 2,
+  "words": [
+   [
+    "सफ़ेद",
+    "safed",
+    "white"
+   ],
+   [
+    "नारंगी",
+    "naarangee",
+    "orange"
+   ],
+   [
+    "गुलाबी",
+    "gulaabee",
+    "pink"
+   ],
+   [
+    "बैंगनी",
+    "baingnee",
+    "purple"
+   ],
+   [
+    "लाल",
+    "laal",
+    "red"
+   ],
+   [
+    "नीला",
+    "neelaa",
+    "blue"
+   ],
+   [
+    "पीला",
+    "peelaa",
+    "yellow"
+   ],
+   [
+    "हरा",
+    "haraa",
+    "green"
+   ],
+   [
+    "काला",
+    "kaalaa",
+    "black"
+   ],
+   [
+    "भूरा",
+    "bhooraa",
+    "brown"
+   ]
+  ],
+  "tips": [
+   "In the grid, a consonant and its sign share one square, just as a Hindi reader sees them.",
+   "Say each word when you circle it."
+  ],
+  "short": "Word search: colours",
+  "day": 2
+ },
+ {
+  "slug": "fruit-words-in-hindi",
+  "title": "Fruit names in Hindi",
+  "cat": "Picture words",
+  "color": "#C75B00",
+  "desc": "11 fruit names with pictures, Hindi script, English letters and meanings, all on one page.",
+  "pages": 1,
+  "words": [
+   [
+    "आम",
+    "aam",
+    "mango"
+   ],
+   [
+    "केला",
+    "kelaa",
+    "banana"
+   ],
+   [
+    "सेब",
+    "seb",
+    "apple"
+   ],
+   [
+    "संतरा",
+    "santaraa",
+    "orange"
+   ],
+   [
+    "अंगूर",
+    "angoor",
+    "grapes"
+   ],
+   [
+    "अनानास",
+    "anaanaas",
+    "pineapple"
+   ],
+   [
+    "तरबूज़",
+    "tarbooz",
+    "watermelon"
+   ],
+   [
+    "नींबू",
+    "neemboo",
+    "lemon"
+   ],
+   [
+    "नाशपाती",
+    "naashpaatee",
+    "pear"
+   ],
+   [
+    "नारियल",
+    "naariyal",
+    "coconut"
+   ],
+   [
+    "आड़ू",
+    "aadoo",
+    "peach"
+   ]
+  ],
+  "tips": [
+   "Cover the English and see how many your child remembers.",
+   "Point at the real thing and say the Hindi word."
+  ],
+  "short": "Fruit names in Hindi",
+  "day": 3
+ },
+ {
+  "slug": "diwali-card-to-colour-in-hindi",
+  "title": "Diwali card to colour",
+  "cat": "Cards to colour",
+  "color": "#C2185B",
+  "desc": "Big outline letters that say “shubh deevaalee” (happy diwali) for your child to colour in and give away.",
+  "pages": 1,
+  "words": [
+   [
+    "शुभ दीवाली",
+    "shubh deevaalee",
+    "Happy Diwali"
+   ]
+  ],
+  "tips": [
+   "Print on thick paper and fold, or stick it on the fridge.",
+   "Trace the letters with a finger first, then colour."
+  ],
+  "short": "Diwali card to colour",
+  "day": 4
+ },
+ {
+  "slug": "hindi-letter-consonant-kha",
+  "title": "Trace the Hindi letter ख (kha)",
+  "cat": "Letters",
+  "color": "#0B6E75",
+  "desc": "Trace and write ख, said “kha”, like k in kite, with a puff of air. The picture word is खरगोश (khargosh), which means rabbit.",
+  "pages": 1,
+  "words": [
+   [
+    "खरगोश",
+    "khargosh",
+    "rabbit"
+   ]
+  ],
+  "tips": [
+   "Say “kha” out loud each time your child finishes one ख.",
+   "Draw the shape first and the line on top last."
+  ],
+  "short": "Hindi letter ख",
+  "day": 5
+ },
+ {
+  "slug": "hindi-word-search-body",
+  "title": "Hindi word search: my body",
+  "cat": "Word searches",
+  "color": "#5B7F1D",
+  "desc": "Find 10 Hindi words from the theme “my body” in the grid. Each word has a picture clue, and the answers are on page two.",
+  "pages": 2,
+  "words": [
+   [
+    "उँगली",
+    "unglee",
+    "finger"
+   ],
+   [
+    "घुटना",
+    "ghutnaa",
+    "knee"
+   ],
+   [
+    "सिर",
+    "sir",
+    "head"
+   ],
+   [
+    "बाल",
+    "baal",
+    "hair"
+   ],
+   [
+    "आँख",
+    "aankh",
+    "eye"
+   ],
+   [
+    "कान",
+    "kaan",
+    "ear"
+   ],
+   [
+    "नाक",
+    "naak",
+    "nose"
+   ],
+   [
+    "मुँह",
+    "munh",
+    "mouth"
+   ],
+   [
+    "दाँत",
+    "daant",
+    "tooth"
+   ],
+   [
+    "हाथ",
+    "haath",
+    "hand"
+   ]
+  ],
+  "tips": [
+   "In the grid, a consonant and its sign share one square, just as a Hindi reader sees them.",
+   "Say each word when you circle it."
+  ],
+  "short": "Word search: my body",
+  "day": 6
+ },
+ {
+  "slug": "body-words-in-hindi",
+  "title": "Parts of the body in Hindi",
+  "cat": "Picture words",
+  "color": "#C75B00",
+  "desc": "11 body words with pictures, Hindi script, English letters and meanings, all on one page.",
+  "pages": 1,
+  "words": [
+   [
+    "सिर",
+    "sir",
+    "head"
+   ],
+   [
+    "बाल",
+    "baal",
+    "hair"
+   ],
+   [
+    "आँख",
+    "aankh",
+    "eye"
+   ],
+   [
+    "कान",
+    "kaan",
+    "ear"
+   ],
+   [
+    "नाक",
+    "naak",
+    "nose"
+   ],
+   [
+    "मुँह",
+    "munh",
+    "mouth"
+   ],
+   [
+    "दाँत",
+    "daant",
+    "tooth"
+   ],
+   [
+    "हाथ",
+    "haath",
+    "hand"
+   ],
+   [
+    "उँगली",
+    "unglee",
+    "finger"
+   ],
+   [
+    "घुटना",
+    "ghutnaa",
+    "knee"
+   ],
+   [
+    "पैर",
+    "pair",
+    "foot"
+   ]
+  ],
+  "tips": [
+   "Cover the English and see how many your child remembers.",
+   "Point at the real thing and say the Hindi word."
+  ],
+  "short": "Parts of the body in Hindi",
+  "day": 7
+ },
+ {
+  "slug": "holi-card-to-colour-in-hindi",
+  "title": "Holi card to colour",
+  "cat": "Cards to colour",
+  "color": "#C2185B",
+  "desc": "Big outline letters that say “holee mubaarak” (happy holi) for your child to colour in and give away.",
+  "pages": 1,
+  "words": [
+   [
+    "होली मुबारक",
+    "holee mubaarak",
+    "Happy Holi"
+   ]
+  ],
+  "tips": [
+   "Print on thick paper and fold, or stick it on the fridge.",
+   "Trace the letters with a finger first, then colour."
+  ],
+  "short": "Holi card to colour",
+  "day": 8
+ },
+ {
+  "slug": "hindi-letter-consonant-ga",
+  "title": "Trace the Hindi letter ग (ga)",
+  "cat": "Letters",
+  "color": "#0B6E75",
+  "desc": "Trace and write ग, said “ga”, like g in go. The picture word is गमला (gamlaa), which means flower pot.",
+  "pages": 1,
+  "words": [
+   [
+    "गमला",
+    "gamlaa",
+    "flower pot"
+   ]
+  ],
+  "tips": [
+   "Say “ga” out loud each time your child finishes one ग.",
+   "Draw the shape first and the line on top last."
+  ],
+  "short": "Hindi letter ग",
+  "day": 9
+ },
+ {
+  "slug": "hindi-word-search-birds",
+  "title": "Hindi word search: birds",
+  "cat": "Word searches",
+  "color": "#5B7F1D",
+  "desc": "Find 10 Hindi words from the theme “birds” in the grid. Each word has a picture clue, and the answers are on page two.",
+  "pages": 2,
+  "words": [
+   [
+    "कबूतर",
+    "kabootar",
+    "pigeon"
+   ],
+   [
+    "पेंगुइन",
+    "penguin",
+    "penguin"
+   ],
+   [
+    "बतख",
+    "batakh",
+    "duck"
+   ],
+   [
+    "गरुड़",
+    "garud",
+    "eagle"
+   ],
+   [
+    "मोर",
+    "mor",
+    "peacock"
+   ],
+   [
+    "तोता",
+    "totaa",
+    "parrot"
+   ],
+   [
+    "उल्लू",
+    "ulloo",
+    "owl"
+   ],
+   [
+    "कौआ",
+    "kauaa",
+    "crow"
+   ],
+   [
+    "मुर्गा",
+    "murgaa",
+    "rooster"
+   ],
+   [
+    "हंस",
+    "hans",
+    "swan"
+   ]
+  ],
+  "tips": [
+   "In the grid, a consonant and its sign share one square, just as a Hindi reader sees them.",
+   "Say each word when you circle it."
+  ],
+  "short": "Word search: birds",
+  "day": 10
+ },
+ {
+  "slug": "food-words-in-hindi",
+  "title": "Food and drink in Hindi",
+  "cat": "Picture words",
+  "color": "#C75B00",
+  "desc": "12 food and drink words with pictures, Hindi script, English letters and meanings, all on one page.",
+  "pages": 1,
+  "words": [
+   [
+    "रोटी",
+    "rotee",
+    "flatbread"
+   ],
+   [
+    "चावल",
+    "chaaval",
+    "rice"
+   ],
+   [
+    "दाल",
+    "daal",
+    "lentils"
+   ],
+   [
+    "सब्ज़ी",
+    "sabzee",
+    "vegetables"
+   ],
+   [
+    "दही",
+    "dahee",
+    "yoghurt"
+   ],
+   [
+    "दूध",
+    "doodh",
+    "milk"
+   ],
+   [
+    "पानी",
+    "paanee",
+    "water"
+   ],
+   [
+    "चाय",
+    "chaay",
+    "tea"
+   ],
+   [
+    "अंडा",
+    "andaa",
+    "egg"
+   ],
+   [
+    "शहद",
+    "shahad",
+    "honey"
+   ],
+   [
+    "मिठाई",
+    "mithaaee",
+    "sweets"
+   ],
+   [
+    "नमक",
+    "namak",
+    "salt"
+   ]
+  ],
+  "tips": [
+   "Cover the English and see how many your child remembers.",
+   "Point at the real thing and say the Hindi word."
+  ],
+  "short": "Food and drink in Hindi",
+  "day": 11
+ },
+ {
+  "slug": "namaste-poster-to-colour",
+  "title": "Namaste poster to colour",
+  "cat": "Cards to colour",
+  "color": "#C2185B",
+  "desc": "Big outline letters that say “namaste” (hello) for your child to colour in and give away.",
+  "pages": 1,
+  "words": [
+   [
+    "नमस्ते",
+    "namaste",
+    "Hello"
+   ]
+  ],
+  "tips": [
+   "Print on thick paper and fold, or stick it on the fridge.",
+   "Trace the letters with a finger first, then colour."
+  ],
+  "short": "Namaste poster to colour",
+  "day": 12
+ },
+ {
+  "slug": "hindi-letter-consonant-gha",
+  "title": "Trace the Hindi letter घ (gha)",
+  "cat": "Letters",
+  "color": "#0B6E75",
+  "desc": "Trace and write घ, said “gha”, g with a big puff of air. The picture word is घर (ghar), which means home, house.",
+  "pages": 1,
+  "words": [
+   [
+    "घर",
+    "ghar",
+    "home, house"
+   ]
+  ],
+  "tips": [
+   "Say “gha” out loud each time your child finishes one घ.",
+   "Draw the shape first and the line on top last."
+  ],
+  "short": "Hindi letter घ",
+  "day": 13
+ },
+ {
+  "slug": "hindi-word-search-fruit",
+  "title": "Hindi word search: fruit",
+  "cat": "Word searches",
+  "color": "#5B7F1D",
+  "desc": "Find 10 Hindi words from the theme “fruit” in the grid. Each word has a picture clue, and the answers are on page two.",
+  "pages": 2,
+  "words": [
+   [
+    "अनानास",
+    "anaanaas",
+    "pineapple"
+   ],
+   [
+    "तरबूज़",
+    "tarbooz",
+    "watermelon"
+   ],
+   [
+    "नाशपाती",
+    "naashpaatee",
+    "pear"
+   ],
+   [
+    "नारियल",
+    "naariyal",
+    "coconut"
+   ],
+   [
+    "संतरा",
+    "santaraa",
+    "orange"
+   ],
+   [
+    "अंगूर",
+    "angoor",
+    "grapes"
+   ],
+   [
+    "आम",
+    "aam",
+    "mango"
+   ],
+   [
+    "केला",
+    "kelaa",
+    "banana"
+   ],
+   [
+    "सेब",
+    "seb",
+    "apple"
+   ],
+   [
+    "नींबू",
+    "neemboo",
+    "lemon"
+   ]
+  ],
+  "tips": [
+   "In the grid, a consonant and its sign share one square, just as a Hindi reader sees them.",
+   "Say each word when you circle it."
+  ],
+  "short": "Word search: fruit",
+  "day": 14
+ },
+ {
+  "slug": "weather-words-in-hindi",
+  "title": "Weather and sky words in Hindi",
+  "cat": "Picture words",
+  "color": "#C75B00",
+  "desc": "9 weather and sky words with pictures, Hindi script, English letters and meanings, all on one page.",
+  "pages": 1,
+  "words": [
+   [
+    "सूरज",
+    "sooraj",
+    "sun"
+   ],
+   [
+    "चाँद",
+    "chaand",
+    "moon"
+   ],
+   [
+    "तारा",
+    "taaraa",
+    "star"
+   ],
+   [
+    "बादल",
+    "baadal",
+    "cloud"
+   ],
+   [
+    "बारिश",
+    "baarish",
+    "rain"
+   ],
+   [
+    "बर्फ़",
+    "baraf",
+    "snow, ice"
+   ],
+   [
+    "हवा",
+    "havaa",
+    "wind, air"
+   ],
+   [
+    "बिजली",
+    "bijlee",
+    "lightning"
+   ],
+   [
+    "इंद्रधनुष",
+    "indradhanush",
+    "rainbow"
+   ]
+  ],
+  "tips": [
+   "Cover the English and see how many your child remembers.",
+   "Point at the real thing and say the Hindi word."
+  ],
+  "short": "Weather and sky words in Hindi",
+  "day": 15
+ },
+ {
+  "slug": "love-you-grandma-hindi-card",
+  "title": "Card for Dadi or Nani",
+  "cat": "Cards to colour",
+  "color": "#C2185B",
+  "desc": "Big outline letters that say “pyaaree daadee” (dear grandma) for your child to colour in and give away. Page one is for Dadi, page two is for Nani.",
+  "pages": 2,
+  "words": [
+   [
+    "प्यारी दादी",
+    "pyaaree daadee",
+    "Dear Grandma"
+   ]
+  ],
+  "tips": [
+   "Print on thick paper and fold, or stick it on the fridge.",
+   "Trace the letters with a finger first, then colour."
+  ],
+  "short": "Card for Dadi or Nani",
+  "day": 16
+ },
+ {
+  "slug": "hindi-letter-consonant-cha",
+  "title": "Trace the Hindi letter च (cha)",
+  "cat": "Letters",
+  "color": "#0B6E75",
+  "desc": "Trace and write च, said “cha”, like ch in chip. The picture word is चम्मच (chammach), which means spoon.",
+  "pages": 1,
+  "words": [
+   [
+    "चम्मच",
+    "chammach",
+    "spoon"
+   ]
+  ],
+  "tips": [
+   "Say “cha” out loud each time your child finishes one च.",
+   "Draw the shape first and the line on top last."
+  ],
+  "short": "Hindi letter च",
+  "day": 17
+ },
+ {
+  "slug": "hindi-word-search-vegetables",
+  "title": "Hindi word search: vegetables",
+  "cat": "Word searches",
+  "color": "#5B7F1D",
+  "desc": "Find 10 Hindi words from the theme “vegetables” in the grid. Each word has a picture clue, and the answers are on page two.",
+  "pages": 2,
+  "words": [
+   [
+    "टमाटर",
+    "tamaatar",
+    "tomato"
+   ],
+   [
+    "लहसुन",
+    "lahsun",
+    "garlic"
+   ],
+   [
+    "गाजर",
+    "gaajar",
+    "carrot"
+   ],
+   [
+    "मटर",
+    "matar",
+    "peas"
+   ],
+   [
+    "बैंगन",
+    "baingan",
+    "aubergine, eggplant"
+   ],
+   [
+    "आलू",
+    "aaloo",
+    "potato"
+   ],
+   [
+    "प्याज़",
+    "pyaaz",
+    "onion"
+   ],
+   [
+    "मिर्च",
+    "mirch",
+    "chilli"
+   ],
+   [
+    "मक्का",
+    "makkaa",
+    "corn"
+   ],
+   [
+    "खीरा",
+    "kheeraa",
+    "cucumber"
+   ]
+  ],
+  "tips": [
+   "In the grid, a consonant and its sign share one square, just as a Hindi reader sees them.",
+   "Say each word when you circle it."
+  ],
+  "short": "Word search: vegetables",
+  "day": 18
+ },
+ {
+  "slug": "hindi-letter-consonant-ja",
+  "title": "Trace the Hindi letter ज (ja)",
+  "cat": "Letters",
+  "color": "#0B6E75",
+  "desc": "Trace and write ज, said “ja”, like j in jam. The picture word is जहाज़ (jahaaz), which means ship.",
+  "pages": 1,
+  "words": [
+   [
+    "जहाज़",
+    "jahaaz",
+    "ship"
+   ]
+  ],
+  "tips": [
+   "Say “ja” out loud each time your child finishes one ज.",
+   "Draw the shape first and the line on top last."
+  ],
+  "short": "Hindi letter ज",
+  "day": 19
+ },
+ {
+  "slug": "hindi-word-search-home",
+  "title": "Hindi word search: around the house",
+  "cat": "Word searches",
+  "color": "#5B7F1D",
+  "desc": "Find 10 Hindi words from the theme “around the house” in the grid. Each word has a picture clue, and the answers are on page two.",
+  "pages": 2,
+  "words": [
+   [
+    "दरवाज़ा",
+    "darvaazaa",
+    "door"
+   ],
+   [
+    "खिड़की",
+    "khidkee",
+    "window"
+   ],
+   [
+    "बिस्तर",
+    "bistar",
+    "bed"
+   ],
+   [
+    "साबुन",
+    "saabun",
+    "soap"
+   ],
+   [
+    "कुर्सी",
+    "kursee",
+    "chair"
+   ],
+   [
+    "बत्ती",
+    "battee",
+    "light"
+   ],
+   [
+    "घड़ी",
+    "ghadee",
+    "watch, clock"
+   ],
+   [
+    "चाबी",
+    "chaabee",
+    "key"
+   ],
+   [
+    "ताला",
+    "taalaa",
+    "lock"
+   ],
+   [
+    "शीशा",
+    "sheeshaa",
+    "mirror, glass"
+   ]
+  ],
+  "tips": [
+   "In the grid, a consonant and its sign share one square, just as a Hindi reader sees them.",
+   "Say each word when you circle it."
+  ],
+  "short": "Word search: around the house",
+  "day": 20
+ },
+ {
+  "slug": "hindi-letter-consonant-ta-hard",
+  "title": "Trace the Hindi letter ट (ta)",
+  "cat": "Letters",
+  "color": "#0B6E75",
+  "desc": "Trace and write ट, said “ta”, t with your tongue curled back. The picture word is टमाटर (tamaatar), which means tomato.",
+  "pages": 1,
+  "words": [
+   [
+    "टमाटर",
+    "tamaatar",
+    "tomato"
+   ]
+  ],
+  "tips": [
+   "Say “ta” out loud each time your child finishes one ट.",
+   "Draw the shape first and the line on top last."
+  ],
+  "short": "Hindi letter ट",
+  "day": 21
+ },
+ {
+  "slug": "hindi-word-search-school",
+  "title": "Hindi word search: at school",
+  "cat": "Word searches",
+  "color": "#5B7F1D",
+  "desc": "Find 10 Hindi words from the theme “at school” in the grid. Each word has a picture clue, and the answers are on page two.",
+  "pages": 2,
+  "words": [
+   [
+    "अध्यापक",
+    "adhyaapak",
+    "teacher"
+   ],
+   [
+    "किताब",
+    "kitaab",
+    "book"
+   ],
+   [
+    "पेंसिल",
+    "pensil",
+    "pencil"
+   ],
+   [
+    "कलम",
+    "kalam",
+    "pen"
+   ],
+   [
+    "कागज़",
+    "kaagaz",
+    "paper"
+   ],
+   [
+    "विज्ञान",
+    "vigyaan",
+    "science"
+   ],
+   [
+    "कैंची",
+    "kainchee",
+    "scissors"
+   ],
+   [
+    "बस्ता",
+    "bastaa",
+    "school bag"
+   ],
+   [
+    "घंटी",
+    "ghantee",
+    "bell"
+   ],
+   [
+    "गेंद",
+    "gend",
+    "ball"
+   ]
+  ],
+  "tips": [
+   "In the grid, a consonant and its sign share one square, just as a Hindi reader sees them.",
+   "Say each word when you circle it."
+  ],
+  "short": "Word search: at school",
+  "day": 22
+ },
+ {
+  "slug": "hindi-letter-consonant-ta-soft",
+  "title": "Trace the Hindi letter त (ta)",
+  "cat": "Letters",
+  "color": "#0B6E75",
+  "desc": "Trace and write त, said “ta”, soft t, tongue touching your teeth. The picture word is तितली (titlee), which means butterfly.",
+  "pages": 1,
+  "words": [
+   [
+    "तितली",
+    "titlee",
+    "butterfly"
+   ]
+  ],
+  "tips": [
+   "Say “ta” out loud each time your child finishes one त.",
+   "Draw the shape first and the line on top last."
+  ],
+  "short": "Hindi letter त",
+  "day": 23
+ },
+ {
+  "slug": "hindi-word-search-clothes",
+  "title": "Hindi word search: clothes",
+  "cat": "Word searches",
+  "color": "#5B7F1D",
+  "desc": "Find 10 Hindi words from the theme “clothes” in the grid. Each word has a picture clue, and the answers are on page two.",
+  "pages": 2,
+  "words": [
+   [
+    "पतलून",
+    "patloon",
+    "trousers, pants"
+   ],
+   [
+    "कमीज़",
+    "kameez",
+    "shirt"
+   ],
+   [
+    "दस्ताने",
+    "dastaane",
+    "gloves"
+   ],
+   [
+    "साड़ी",
+    "saaree",
+    "sari"
+   ],
+   [
+    "जूता",
+    "jootaa",
+    "shoe"
+   ],
+   [
+    "मोज़ा",
+    "mozaa",
+    "sock"
+   ],
+   [
+    "टोपी",
+    "topee",
+    "cap"
+   ],
+   [
+    "चश्मा",
+    "chashmaa",
+    "glasses"
+   ],
+   [
+    "कोट",
+    "kot",
+    "coat"
+   ],
+   [
+    "थैला",
+    "thailaa",
+    "bag"
+   ]
+  ],
+  "tips": [
+   "In the grid, a consonant and its sign share one square, just as a Hindi reader sees them.",
+   "Say each word when you circle it."
+  ],
+  "short": "Word search: clothes",
+  "day": 24
+ },
+ {
+  "slug": "hindi-letter-consonant-da",
+  "title": "Trace the Hindi letter द (da)",
+  "cat": "Letters",
+  "color": "#0B6E75",
+  "desc": "Trace and write द, said “da”, soft d, tongue touching your teeth. The picture word is दरवाज़ा (darvaazaa), which means door.",
+  "pages": 1,
+  "words": [
+   [
+    "दरवाज़ा",
+    "darvaazaa",
+    "door"
+   ]
+  ],
+  "tips": [
+   "Say “da” out loud each time your child finishes one द.",
+   "Draw the shape first and the line on top last."
+  ],
+  "short": "Hindi letter द",
+  "day": 25
+ },
+ {
+  "slug": "hindi-word-search-travel",
+  "title": "Hindi word search: going places",
+  "cat": "Word searches",
+  "color": "#5B7F1D",
+  "desc": "Find 9 Hindi words from the theme “going places” in the grid. Each word has a picture clue, and the answers are on page two.",
+  "pages": 2,
+  "words": [
+   [
+    "साइकिल",
+    "saaikil",
+    "bicycle"
+   ],
+   [
+    "जहाज़",
+    "jahaaz",
+    "ship"
+   ],
+   [
+    "सड़क",
+    "sadak",
+    "road"
+   ],
+   [
+    "कार",
+    "kaar",
+    "car"
+   ],
+   [
+    "बस",
+    "bas",
+    "bus"
+   ],
+   [
+    "रेल",
+    "rel",
+    "train"
+   ],
+   [
+    "नाव",
+    "naav",
+    "boat"
+   ],
+   [
+    "ट्रक",
+    "trak",
+    "truck"
+   ],
+   [
+    "पुल",
+    "pul",
+    "bridge"
+   ]
+  ],
+  "tips": [
+   "In the grid, a consonant and its sign share one square, just as a Hindi reader sees them.",
+   "Say each word when you circle it."
+  ],
+  "short": "Word search: going places",
+  "day": 26
+ },
+ {
+  "slug": "hindi-letter-consonant-na",
+  "title": "Trace the Hindi letter न (na)",
+  "cat": "Letters",
+  "color": "#0B6E75",
+  "desc": "Trace and write न, said “na”, like n in no. The picture word is नल (nal), which means tap.",
+  "pages": 1,
+  "words": [
+   [
+    "नल",
+    "nal",
+    "tap"
+   ]
+  ],
+  "tips": [
+   "Say “na” out loud each time your child finishes one न.",
+   "Draw the shape first and the line on top last."
+  ],
+  "short": "Hindi letter न",
+  "day": 27
+ },
+ {
+  "slug": "hindi-word-search-weather",
+  "title": "Hindi word search: weather and sky",
+  "cat": "Word searches",
+  "color": "#5B7F1D",
+  "desc": "Find 9 Hindi words from the theme “weather and sky” in the grid. Each word has a picture clue, and the answers are on page two.",
+  "pages": 2,
+  "words": [
+   [
+    "इंद्रधनुष",
+    "indradhanush",
+    "rainbow"
+   ],
+   [
+    "सूरज",
+    "sooraj",
+    "sun"
+   ],
+   [
+    "बादल",
+    "baadal",
+    "cloud"
+   ],
+   [
+    "बारिश",
+    "baarish",
+    "rain"
+   ],
+   [
+    "बिजली",
+    "bijlee",
+    "lightning"
+   ],
+   [
+    "चाँद",
+    "chaand",
+    "moon"
+   ],
+   [
+    "तारा",
+    "taaraa",
+    "star"
+   ],
+   [
+    "बर्फ़",
+    "baraf",
+    "snow, ice"
+   ],
+   [
+    "हवा",
+    "havaa",
+    "wind, air"
+   ]
+  ],
+  "tips": [
+   "In the grid, a consonant and its sign share one square, just as a Hindi reader sees them.",
+   "Say each word when you circle it."
+  ],
+  "short": "Word search: weather and sky",
+  "day": 28
+ },
+ {
+  "slug": "hindi-letter-consonant-pa",
+  "title": "Trace the Hindi letter प (pa)",
+  "cat": "Letters",
+  "color": "#0B6E75",
+  "desc": "Trace and write प, said “pa”, like p in spin. The picture word is पतंग (patang), which means kite.",
+  "pages": 1,
+  "words": [
+   [
+    "पतंग",
+    "patang",
+    "kite"
+   ]
+  ],
+  "tips": [
+   "Say “pa” out loud each time your child finishes one प.",
+   "Draw the shape first and the line on top last."
+  ],
+  "short": "Hindi letter प",
+  "day": 29
+ },
+ {
+  "slug": "hindi-word-search-actions",
+  "title": "Hindi word search: what we do",
+  "cat": "Word searches",
+  "color": "#5B7F1D",
+  "desc": "Find 10 Hindi words from the theme “what we do” in the grid. Each word has a picture clue, and the answers are on page two.",
+  "pages": 2,
+  "words": [
+   [
+    "पढ़ना",
+    "padhnaa",
+    "to read"
+   ],
+   [
+    "लिखना",
+    "likhnaa",
+    "to write"
+   ],
+   [
+    "दौड़ना",
+    "daudnaa",
+    "to run"
+   ],
+   [
+    "चलना",
+    "chalnaa",
+    "to walk"
+   ],
+   [
+    "हँसना",
+    "hansnaa",
+    "to laugh"
+   ],
+   [
+    "नाचना",
+    "naachnaa",
+    "to dance"
+   ],
+   [
+    "खाना",
+    "khaanaa",
+    "to eat; food"
+   ],
+   [
+    "सोना",
+    "sonaa",
+    "to sleep"
+   ],
+   [
+    "रोना",
+    "ronaa",
+    "to cry"
+   ],
+   [
+    "गाना",
+    "gaanaa",
+    "to sing; song"
+   ]
+  ],
+  "tips": [
+   "In the grid, a consonant and its sign share one square, just as a Hindi reader sees them.",
+   "Say each word when you circle it."
+  ],
+  "short": "Word search: what we do",
+  "day": 30
+ },
+ {
+  "slug": "hindi-letter-consonant-ba",
+  "title": "Trace the Hindi letter ब (ba)",
+  "cat": "Letters",
+  "color": "#0B6E75",
+  "desc": "Trace and write ब, said “ba”, like b in bus. The picture word is बकरी (bakree), which means goat.",
+  "pages": 1,
+  "words": [
+   [
+    "बकरी",
+    "bakree",
+    "goat"
+   ]
+  ],
+  "tips": [
+   "Say “ba” out loud each time your child finishes one ब.",
+   "Draw the shape first and the line on top last."
+  ],
+  "short": "Hindi letter ब",
+  "day": 31
+ },
+ {
+  "slug": "hindi-letter-consonant-ma",
+  "title": "Trace the Hindi letter म (ma)",
+  "cat": "Letters",
+  "color": "#0B6E75",
+  "desc": "Trace and write म, said “ma”, like m in mum. The picture word is मछली (machhlee), which means fish.",
+  "pages": 1,
+  "words": [
+   [
+    "मछली",
+    "machhlee",
+    "fish"
+   ]
+  ],
+  "tips": [
+   "Say “ma” out loud each time your child finishes one म.",
+   "Draw the shape first and the line on top last."
+  ],
+  "short": "Hindi letter म",
+  "day": 32
+ },
+ {
+  "slug": "hindi-letter-consonant-ra",
+  "title": "Trace the Hindi letter र (ra)",
+  "cat": "Letters",
+  "color": "#0B6E75",
+  "desc": "Trace and write र, said “ra”, a quick tap of the tongue. The picture word is रेल (rel), which means train.",
+  "pages": 1,
+  "words": [
+   [
+    "रेल",
+    "rel",
+    "train"
+   ]
+  ],
+  "tips": [
+   "Say “ra” out loud each time your child finishes one र.",
+   "Draw the shape first and the line on top last."
+  ],
+  "short": "Hindi letter र",
+  "day": 33
+ },
+ {
+  "slug": "hindi-letter-consonant-la",
+  "title": "Trace the Hindi letter ल (la)",
+  "cat": "Letters",
+  "color": "#0B6E75",
+  "desc": "Trace and write ल, said “la”, like l in love. The picture word is लोमड़ी (lomdee), which means fox.",
+  "pages": 1,
+  "words": [
+   [
+    "लोमड़ी",
+    "lomdee",
+    "fox"
+   ]
+  ],
+  "tips": [
+   "Say “la” out loud each time your child finishes one ल.",
+   "Draw the shape first and the line on top last."
+  ],
+  "short": "Hindi letter ल",
+  "day": 34
+ },
+ {
+  "slug": "hindi-letter-consonant-sa",
+  "title": "Trace the Hindi letter स (sa)",
+  "cat": "Letters",
+  "color": "#0B6E75",
+  "desc": "Trace and write स, said “sa”, like s in sun. The picture word is सेब (seb), which means apple.",
+  "pages": 1,
+  "words": [
+   [
+    "सेब",
+    "seb",
+    "apple"
+   ]
+  ],
+  "tips": [
+   "Say “sa” out loud each time your child finishes one स.",
+   "Draw the shape first and the line on top last."
+  ],
+  "short": "Hindi letter स",
+  "day": 35
+ }
+]
