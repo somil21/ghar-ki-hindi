@@ -2,7 +2,7 @@ name: Publish website
 
 on:
   schedule:
-    - cron: "17 1 * * *"      # 6:47 AM IST. If GitHub runs it late, the right sheets still appear.
+    - cron: "17 * * * *"      # every hour, because GitHub skips or delays most of them. Only the first run of the day publishes.
   push:
     branches: [main]
   workflow_dispatch:
@@ -20,10 +20,25 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
+      - name: Is today's version already up?
+        id: gate
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          last=$(gh api "repos/${{ github.repository }}/commits/gh-pages" --jq .commit.message || true)
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$last" = "Site for $(TZ=Asia/Kolkata date +%F)" ]; then
+            echo "already up: $last"; echo "go=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "publishing (last: $last)"; echo "go=true" >> "$GITHUB_OUTPUT"
+          fi
       - uses: actions/checkout@v7
+        if: steps.gate.outputs.go == 'true'
       - run: python3 test_site.py
+        if: steps.gate.outputs.go == 'true'
       - run: python3 publish.py
+        if: steps.gate.outputs.go == 'true'
       - name: Put the site on the gh-pages branch
+        if: steps.gate.outputs.go == 'true'
         run: |
           cd public
           git init -q -b gh-pages
@@ -33,10 +48,11 @@ jobs:
           git commit -qm "Site for $(TZ=Asia/Kolkata date +%F)"
           git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" gh-pages
       - name: Ask GitHub Pages to rebuild
+        if: steps.gate.outputs.go == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh api -X POST "repos/${{ github.repository }}/pages/builds" || echo "Pages is not switched on yet"
       - name: Tell search engines about new pages
-        if: github.event_name != 'push'
+        if: steps.gate.outputs.go == 'true' && github.event_name != 'push'
         continue-on-error: true
         run: python3 ping.py ${{ github.event_name == 'workflow_dispatch' && 'all' || '' }}
