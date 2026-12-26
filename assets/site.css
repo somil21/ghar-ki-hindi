@@ -1,0 +1,39 @@
+@font-face{font-family:Baloo;font-weight:600;src:url(fonts/baloo-2-devanagari-600-normal.woff2);unicode-range:U+0900-097F,U+200C-200D,U+25CC;font-display:swap}
+@font-face{font-family:Baloo;font-weight:600;src:url(fonts/baloo-2-latin-600-normal.woff2);unicode-range:U+0000-00FF,U+2000-206F;font-display:swap}
+@font-face{font-family:Baloo;font-weight:800;src:url(fonts/baloo-2-devanagari-800-normal.woff2);unicode-range:U+0900-097F,U+200C-200D,U+25CC;font-display:swap}
+@font-face{font-family:Baloo;font-weight:800;src:url(fonts/baloo-2-latin-800-normal.woff2);unicode-range:U+0000-00FF,U+2000-206F;font-display:swap}
+@font-face{font-family:Mukta;font-weight:400;src:url(fonts/mukta-devanagari-400-normal.woff2);unicode-range:U+0900-097F,U+200C-200D;font-display:swap}
+@font-face{font-family:Mukta;font-weight:400;src:url(fonts/mukta-latin-400-normal.woff2);unicode-range:U+0000-00FF,U+2000-206F;font-display:swap}
+@font-face{font-family:Mukta;font-weight:700;src:url(fonts/mukta-devanagari-700-normal.woff2);unicode-range:U+0900-097F,U+200C-200D;font-display:swap}
+@font-face{font-family:Mukta;font-weight:700;src:url(fonts/mukta-latin-700-normal.woff2);unicode-range:U+0000-00FF,U+2000-206F;font-display:swap}
+@font-face{font-family:Lipi;font-weight:100;src:url(fonts/noto-sans-devanagari-devanagari-100-normal.woff2)}
+@font-face{font-family:Lipi;font-weight:500;src:url(fonts/noto-sans-devanagari-devanagari-500-normal.woff2)}
+:root{--teal:#0B4F55;--mid:#0B6E75;--sun:#FFC83D;--pink:#C2185B;--ink:#1b2426;--soft:#5a6769;--line:#d9e0e0}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font:400 18px/1.6 Mukta,sans-serif;color:var(--ink);background:#fff}
+a{color:var(--mid)} img{max-width:100%;height:auto;display:block}
+h1,h2,h3{font-family:Baloo,sans-serif;line-height:1.12;text-wrap:balance;color:var(--teal)} h1{font-weight:800;font-size:clamp(34px,6vw,58px)} h2{font-weight:800;font-size:clamp(26px,3.6vw,36px)} h3{font-weight:600;font-size:20px;line-height:1.25}
+.w{max-width:1120px;margin:0 auto;padding:0 20px}
+header{background:var(--sun)} header .w{display:flex;align-items:center;justify-content:space-between;gap:8px 22px;flex-wrap:wrap;padding-top:14px;padding-bottom:10px}
+.logo{font:800 26px/1 Baloo;color:var(--teal);text-decoration:none} nav{display:flex;gap:4px 20px;flex-wrap:wrap} nav a{color:var(--teal);font-weight:700;text-decoration:none;padding:6px 0} nav a:hover{text-decoration:underline}
+.hero{background:var(--sun);padding:26px 0 56px} .hero .w{display:grid;grid-template-columns:1.02fr 1fr;gap:44px;align-items:center} .hero p{font-size:20px;color:#12383c;max-width:34em;margin-top:14px}
+.tool{background:#fff;border-radius:18px;padding:24px 24px 20px} .tool label{font:600 20px/1.3 Baloo;color:var(--teal);display:block}
+.tool input{width:100%;font:400 22px/1.4 Mukta;padding:10px 14px;border:2px solid var(--mid);border-radius:10px;margin:8px 0 10px;background:#fff;color:var(--ink)}
+.tool svg{width:100%;height:auto;display:block} .tool .note{font-size:16px;color:var(--soft);min-height:2.9em;line-height:1.4;margin:8px 0 12px}
+.btn{display:inline-block;font:600 18px/1.2 Baloo;background:var(--pink);color:#fff;border:0;border-radius:10px;padding:14px 24px 11px;text-decoration:none;cursor:pointer} .btn:hover{background:#9d1249} .btn.two{background:#fff;color:var(--mid);box-shadow:inset 0 0 0 2px var(--mid)} .btn.two:hover{background:#eef6f6}
+:focus-visible{outline:3px solid #1F5FBF;outline-offset:3px}
+section{padding:52px 0 8px} .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(205px,1fr));gap:26px 22px;margin-top:20px}
+.c{text-decoration:none;color:inherit;display:block} .c .im{background:#eef3f3;border-radius:12px;padding:14px 14px 0;overflow:hidden;aspect-ratio:1/1.12} .c img{width:100%;border-radius:4px 4px 0 0;box-shadow:0 1px 6px #0b4f5526;transition:transform .2s} .c:hover img{transform:translateY(-5px)} .c h3{margin-top:11px} .c p{font-size:15.5px;color:var(--soft);line-height:1.35}
+.book{background:var(--teal);color:#fff;margin-top:64px;padding:54px 0} .book h2{color:#fff} .book .w{display:grid;grid-template-columns:300px 1fr;gap:48px;align-items:center} .book ul{margin:16px 0 24px;padding-left:20px} .book li{margin:5px 0} .book .btn{background:var(--sun);color:var(--teal)} .book .btn:hover{background:#ffd76b} .book img{border-radius:8px;box-shadow:0 14px 34px #00000055}
+.live{display:flex;align-items:center;justify-content:space-between;gap:20px 40px;margin-top:56px;padding:28px 32px;border-radius:18px;background:#eef6f6} .live p{margin-top:6px;max-width:36em} .live .btn{flex:none} .tool li{margin:6px 0}
+.sheet{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:46px;padding-top:34px;align-items:start} .sheet .pv{background:#eef3f3;border-radius:14px;padding:22px} .sheet .pv img{box-shadow:0 2px 12px #0b4f5530;width:100%} .crumb{font-size:16px;color:var(--soft);margin-bottom:10px}
+.dl{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0 8px} .small{font-size:16px;color:var(--soft)} .sheet h2,.text h2{font-size:26px;margin:34px 0 10px}
+table{border-collapse:collapse;width:100%} td,th{border-bottom:1px solid var(--line);padding:8px 10px 6px 0;text-align:left;vertical-align:baseline} th{font:600 16px Baloo;color:var(--mid)} td:first-child{font:500 22px/1.4 Lipi}
+.scroll{max-height:460px;overflow:auto;border:1px solid var(--line);border-radius:10px;padding:4px 14px}
+.text{max-width:760px;padding-top:34px} .text p,.text li{margin:10px 0} .sam{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:18px;margin-top:18px} .sam img{border:1px solid var(--line);border-radius:6px}
+footer{border-top:1px solid var(--line);margin-top:64px;padding:26px 0 40px;font-size:16px;color:var(--soft)}
+#print{display:none}
+@media(max-width:820px){.live{flex-direction:column;align-items:flex-start;padding:24px 20px} .hero .w,.book .w,.sheet{grid-template-columns:1fr;gap:28px} .book img{max-width:230px} .sheet .pv{order:2;padding:14px} .hero{padding:14px 0 40px} .grid{grid-template-columns:repeat(2,1fr);gap:22px 14px} .c h3{font-size:18px} body{font-size:17px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+@media print{body.printing>*:not(#print){display:none!important} body.printing #print{display:block} @page{margin:12mm}}

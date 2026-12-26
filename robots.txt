@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://somil21.github.io/ghar-ki-hindi/sitemap.xml
